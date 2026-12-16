@@ -25,8 +25,8 @@ A free, standalone **RebornBuddy BotBase** for automating Gold Saucer GATEs and 
 
 ## Installation
 
-1. Go to the **[Releases](../../releases)** page and download **`GateBrawlersBetav1.zip`**.
-2. Right-click **`GateBrawlersBetav1.zip`**, open **Properties**, and check **Unblock** (if present).
+1. Go to the **[Releases](../../releases)** page and download **`GateBrawlersBetav1.1.zip`**.
+2. Right-click **`GateBrawlersBetav1.1zip`**, open **Properties**, and check **Unblock** (if present).
 3. Extract the **`GateBrawlers`** folder directly into your RebornBuddy `BotBases` directory:
    ```text
    Rebornbuddy64\BotBases\GateBrawlers
