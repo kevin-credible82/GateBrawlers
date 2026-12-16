@@ -10,7 +10,7 @@ A free, standalone **RebornBuddy BotBase** for automating Gold Saucer GATEs and 
 
 * **Air Force One:** 100% working (fully automated registration and completion).
 * **Any Way the Wind Blows:** 100% working (pure RNG event; automates moving to the "sweet spot").
-* **The Slice Is Right: Work in progress — clears the early phases reliably. Phase 4 is currently RNG-dependent: full 5-phase clears do happen (including twice in recent testing), but they aren't guaranteed and depend on     Daigoro's angle. Logs from Phase 4 runs are especially helpful while this is being tuned.
+* **The Slice Is Right:** Work in progress — clears the early phases reliably. Phase 4 is currently RNG-dependent: full 5-phase clears do happen (including twice in recent testing), but they aren't guaranteed and depend on Daigoro's angle. Logs from Phase 4 runs are especially helpful while this is being tuned.
 * **Cliffhanger & Leap of Faith:** Disabled (must be completed manually due to jump sequences).
 * **Keybound Brawler Mode:** Standalone toggleable mode with minimal setup—100% working.
 * **2D Bomb Overlay:** Visual helper for Cliffhanger bombs and Slice Is Right bamboo.
