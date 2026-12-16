@@ -10,7 +10,7 @@ A free, standalone **RebornBuddy BotBase** for automating Gold Saucer GATEs and 
 
 * **Air Force One:** 100% working (fully automated registration and completion).
 * **Any Way the Wind Blows:** 100% working (pure RNG event; automates moving to the "sweet spot").
-* **The Slice Is Right:** Work in progress—clears the early phases reliably, with Phase 4 currently hit-or-miss depending on Daigoro's angle. Actively testing fixes for consistent 5-phase clears.
+* **The Slice Is Right: Work in progress — clears the early phases reliably. Phase 4 is currently RNG-dependent: full 5-phase clears do happen (including twice in recent testing), but they aren't guaranteed and depend on     Daigoro's angle. Logs from Phase 4 runs are especially helpful while this is being tuned.
 * **Cliffhanger & Leap of Faith:** Disabled (must be completed manually due to jump sequences).
 * **Keybound Brawler Mode:** Standalone toggleable mode with minimal setup—100% working.
 * **2D Bomb Overlay:** Visual helper for Cliffhanger bombs and Slice Is Right bamboo.
@@ -26,7 +26,7 @@ A free, standalone **RebornBuddy BotBase** for automating Gold Saucer GATEs and 
 ## Installation
 
 1. Go to the **[Releases](../../releases)** page and download **`GateBrawlersBetav1.1.zip`**.
-2. Right-click **`GateBrawlersBetav1.1zip`**, open **Properties**, and check **Unblock** (if present).
+2. Right-click **`GateBrawlersBetav1.1.zip`**, open **Properties**, and check **Unblock** (if present).
 3. Extract the **`GateBrawlers`** folder directly into your RebornBuddy `BotBases` directory:
    ```text
    Rebornbuddy64\BotBases\GateBrawlers
